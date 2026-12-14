@@ -1,6 +1,10 @@
-# Nuxt Minimal Starter
+## TAREAS COMPLETADAS
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+- Implementar la pantalla de listado de casas rurales.
+- Implementar la pantalla de detalle de una casa rural.
+- funcionalidad de búsqueda
+- botón para reservar una casa rural
+
 
 ## Setup
 
@@ -20,56 +24,12 @@ yarn install
 bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
+## EXECUTE APPLICATION
 ```bash
-# npm
-npm run dev
-
-# pnpm
+# RUN FRONT
 pnpm dev
 
-# yarn
-yarn dev
-
-# bun
-bun run dev
+# RUN SERVER
+pnpm run dev:api
 ```
 
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
