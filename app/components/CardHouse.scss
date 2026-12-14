@@ -1,0 +1,75 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    padding: var(--padding-card);
+    background-color: var(--color-card-bg);
+    flex: 1;
+    border-radius: var(--spacing-sm);
+    gap: var(--spacing-sm);
+    box-shadow: 10px 4px 16px 0px rgba(0, 0, 0, 0.27);
+
+
+
+    &_info {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-md);
+
+        &_location {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-xs);
+
+            img {
+                width: 100%;
+                aspect-ratio: 400/269;
+                border-radius: 5px;
+            }
+
+            h4 {
+                font-size: var(--font-size-card);
+            }
+
+            p {
+                color: var(--color-text-muted);
+            }
+
+        }
+
+        &_footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            p {
+                font-size: var(--font-size-base);
+
+                span {
+                    font-weight: 700;
+                }
+            }
+
+            &_btn {
+                padding: var(--padding-btn-outline);
+                background-color: var(--color-card-bg);
+                border: 1px solid;
+                border-radius: var(--spacing-sm);
+                transition: all 0.3s ease;
+
+                &:hover {
+                    cursor: pointer;
+                    background-color: var(--color-accent);
+                    color: var(--color-bg);
+                }
+
+
+            }
+        }
+    }
+}
+
+.remove:hover {
+    cursor: pointer;
+    background-color: red;
+    color: black;
+}

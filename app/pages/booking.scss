@@ -1,0 +1,22 @@
+.section_reservas {
+    display: flex;
+    gap: var(--spacing-md);
+    flex-direction: column;
+
+    h2 {
+        font-size: var(--font-size-hero);
+    }
+
+
+    &_main {
+        display: grid;
+        // Ajusta 220px al ancho mínimo que quieras que tenga cada card
+        grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+        gap: var(--spacing-lg);
+        width: 100%;
+
+    }
+
+
+
+}

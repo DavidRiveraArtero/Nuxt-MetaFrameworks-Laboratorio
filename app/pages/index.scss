@@ -1,0 +1,44 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+
+    &_section_header {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-sm);
+
+
+        h2 {
+            font-size: var(--font-size-hero);
+            font-weight: var(--font-weight-hero);
+        }
+
+        h3 {
+            font-size: var(--font-size-card);
+            font-weight: normal;
+        }
+    }
+
+    &_section_houses {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-lg);
+        flex-wrap: wrap;
+
+        h3 {
+            font-size: var(--font-size-card);
+        }
+
+        &_list {
+            display: grid;
+            // Ajusta 220px al ancho mínimo que quieras que tenga cada card
+            grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+            gap: var(--spacing-lg);
+            width: 100%;
+
+
+
+        }
+    }
+}

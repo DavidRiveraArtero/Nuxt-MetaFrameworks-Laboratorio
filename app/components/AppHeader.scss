@@ -1,0 +1,33 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    h1 {
+        font-size: var(--font-size-section);
+        font-weight: var(--font-weight-section);
+    }
+
+    &_nav_link {
+        display: flex;
+        gap: var(--spacing-lg);
+
+
+
+        a {
+            color: var(--color-card-bg);
+            text-decoration: none;
+            font-size: var(--font-size-base);
+            font-weight: var(--font-weight-regular);
+            padding: var(--padding-btn-outline);
+            background-color: var(--color-primary);
+            transition: all 0.5s ease;
+
+            &:hover {
+                background-color: var(--color-accent);
+                cursor: pointer;
+            }
+        }
+    }
+}

@@ -1,0 +1,104 @@
+.search_container {
+    display: flex;
+    align-items: stretch;
+    gap: var(--spacing-sm);
+    padding: var(--padding-search-bar);
+    background-color: var(--color-card-bg);
+    border: 1px solid var(--color-text-muted);
+    border-radius: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+
+    // En pantallas pequeñas apilamos los campos en vertical
+    @media (max-width: 680px) {
+        flex-direction: column;
+    }
+
+    &_field {
+        display: flex;
+        align-items: center;
+        gap: var(--spacing-sm);
+        flex: 1;
+        padding: var(--padding-btn-outline);
+        border: 1px solid #cbd5e1;
+        border-radius: var(--spacing-sm);
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+        &:focus-within {
+            border-color: var(--color-accent);
+            box-shadow: 0 0 0 2px rgba(21, 101, 168, 0.15);
+        }
+
+        &_icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #64748b;
+            flex-shrink: 0;
+        }
+
+        &_content {
+            display: flex;
+            flex-direction: column;
+            gap: 0.15rem;
+            width: 100%;
+            min-width: 0;
+
+            &_label {
+                font-size: 0.875rem;
+                font-weight: 500;
+                color: #111827;
+                cursor: pointer;
+            }
+
+            &_input {
+                width: 100%;
+                border: none;
+                outline: none;
+                font-size: 0.875rem;
+                font-weight: 400;
+                color: #374151;
+                padding: 0;
+                appearance: none;
+            }
+        }
+
+    }
+
+
+
+
+    // Quita la flecha nativa del <select> si quieres que luzca limpio como en la captura
+    select.search-bar__input {
+        appearance: none;
+        cursor: pointer;
+        color: #6b7280;
+    }
+
+    &_submit {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: var(--padding-btn-primary);
+        min-height: 3.25rem;
+        background-color: #1565a8;
+        color: #ffffff;
+        font-size: 0.95rem;
+        border: none;
+        border-radius: 0.75rem;
+        cursor: pointer;
+        flex-shrink: 0;
+        transition: background-color 0.2s ease;
+
+        &:hover {
+            background-color: #10528a;
+        }
+
+        &:active {
+            background-color: #0d4372;
+        }
+
+        @media (max-width: 680px) {
+            width: 100%;
+        }
+    }
+}
