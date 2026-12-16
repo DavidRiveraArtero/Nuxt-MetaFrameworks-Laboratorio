@@ -15,7 +15,7 @@
 <template>
     <div class="card">
         <div class="card_info">
-            <NuxtLink class="card_info_location" :to="`/hotel/${house.id}`">
+            <NuxtLink class="card_info_location" :to="`/house/${house.id}`">
                 <img :src="house.image" :alt="house.name">
                 <h4>{{ house.name }}</h4>
                 <p>{{ house.city }}</p>

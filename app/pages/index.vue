@@ -6,20 +6,20 @@
     const filterHouse = ref<House[]>(houses.value ? [...houses.value] : [])
 
     useSeoMeta({
-        title: 'HotelMania',
-        description: 'Encuentra tu hotel ideal',
+        title: 'RuralMania',
+        description: 'Encuentra tu casa ideal',
     });
        
 </script>
 <template>
     <div class="main">
         <section class="main_section_header">
-            <h2>Encuentra tu hotel ideal</h2>
+            <h2>Donde empieza tu descanso</h2>
             <h3>Busca y reserva en un solo click</h3>
         </section>
         <Search :houses="houses ?? []" v-model:filter-house="filterHouse!"/>
         <section class="main_section_houses">
-            <h3>Hoteles populares</h3>
+            <h3>Casas populares</h3>
             <div class="main_section_houses_list">
                 <article v-for="house in filterHouse" :key="house.id" >
                     <CardHouse :house="house" />

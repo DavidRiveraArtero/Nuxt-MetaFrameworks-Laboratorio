@@ -25,7 +25,7 @@
   	--font-size-section: 1.6rem; /* ~24px */
   	--font-weight-section: 600;
   
-  /* Títulos de tarjeta: 16px (Seminegrita) — Ideal para leer rápidamente el nombre de cada hotel. */
+  /* Títulos de tarjeta: 16px (Seminegrita) — Ideal para leer rápidamente el nombre de cada casa. */
   	--font-size-card: 1.4rem; /* ~16px */
   	--font-weight-card: 600;
 
@@ -49,7 +49,7 @@
   	--padding-btn-primary: 0.75rem 1.75rem; /* 12px 28px - Botón azul "Buscar" */
   	--padding-btn-outline: 0.45rem 1.1rem;  /* 7px 18px  - Botón bordeado "Reservar" */
   	--padding-search-bar: 0.75rem;          /* 12px      - Contenedor exterior del buscador */
-  	--padding-card: 1rem;                   /* 16px      - Interior de cada tarjeta de hotel */
+  	--padding-card: 1rem;                   /* 16px      - Interior de cada tarjeta */
 }
 
 *,
